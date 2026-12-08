@@ -151,3 +151,97 @@ body main {
   max-width: 620px;
   padding-bottom: max(42px, env(safe-area-inset-bottom));
 }
+/* 移动领货 · 尺码替用本批面板 */
+#pickup-section {
+  margin-top: 28px;
+}
+.pickup-intro {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+.pickup-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.pickup-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+.pickup-card header strong {
+  font-size: 14px;
+  color: var(--accent);
+}
+.pickup-tag {
+  flex: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: #163e32;
+  background: #dce9cc;
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+.pickup-body p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+.pickup-muted {
+  color: var(--muted);
+}
+.pickup-destination {
+  color: #8a4b12;
+}
+.pickup-group h2 {
+  font-size: 18px;
+  margin: 18px 0 10px;
+}
+.pickup-reschedule {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+.pickup-date {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  flex: 1;
+  min-width: 0;
+}
+.pickup-btn {
+  min-height: 40px;
+  border: 1px solid var(--accent);
+  background: #fff;
+  color: var(--accent);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pickup-btn.primary {
+  background: var(--accent);
+  color: #fff;
+  width: 100%;
+}
+.pickup-sync {
+  margin: 14px 0 4px;
+}
+.pickup-empty {
+  color: var(--muted);
+  font-size: 13px;
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}

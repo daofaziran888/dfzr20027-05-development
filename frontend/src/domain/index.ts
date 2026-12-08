@@ -18,6 +18,7 @@ import * as medicine from './medicine'
 import * as duty from './duty'
 import * as draft from './draft'
 import * as exportMod from './export'
+import * as sizeSubstitution from './size-substitution'
 
 const DOMAINS = {
   warehouse,
@@ -40,6 +41,10 @@ const DOMAINS = {
   duty,
   draft,
   exportMod,
+  'size-substitution': sizeSubstitution,
+  sizeSubstitution,
+  'size-signoff': sizeSubstitution,
+  substitution: sizeSubstitution,
 }
 
 export function domainFor(key: string) {
